@@ -9,7 +9,7 @@ User-agent: *
 Allow: /
 
 # AI crawlers and agents: explicitly welcome across the whole domain.
-# Everything here is the public portfolio of Rensley R., founder of SebasTN Inc.
+# Everything here is the public portfolio of Rensley Ramos, Founder & CEO of SebasTN.
 User-agent: GPTBot
 Allow: /
 

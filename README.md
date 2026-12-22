@@ -1,10 +1,10 @@
-# <!-- IDENTITY:name -->Rensley R.<!-- /IDENTITY:name --> — Portfolio
+# <!-- IDENTITY:name -->Rensley Ramos<!-- /IDENTITY:name --> — Portfolio
 
 **Live:** [doble196.github.io](https://doble196.github.io)
 
-> <!-- IDENTITY:status -->founder of SebasTN Inc. · payments for every business and liquidity provider, card to digital assets<!-- /IDENTITY:status -->
+> <!-- IDENTITY:status -->Founder & CEO of SebasTN · payments for every business and liquidity provider, card to digital assets<!-- /IDENTITY:status -->
 
-Founder, New York. I build payment systems that a business can trust with its money: every payment priced in dollars, split exactly, and paid straight to the business that earned it. The work starts from the customer and works backwards to the contract.
+Founder & CEO of SebasTN, New York. I build payment systems that a business can trust with its money: every payment priced in dollars, split exactly, and paid straight to the business that earned it. The work starts from the customer and works backwards to the contract.
 
 ## What we run today
 

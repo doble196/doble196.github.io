@@ -1,6 +1,6 @@
-# Rensley R. - doble196.github.io
+# Rensley Ramos - doble196.github.io
 
-> Founder of SebasTN Inc., New York. Full-stack engineer across AI, data
+> Founder & CEO of SebasTN, New York. Full-stack engineer across AI, data
 > science and blockchain: forecasting and scoring models, LLM assistants inside
 > his apps, production web apps on AWS, and smart contracts live on four chains.
 
@@ -12,7 +12,7 @@
 - [ClickReserv](https://clickreserv.com): booking, payments and point of sale for 200+ business types, on the business's own brand and domain.
 - [Colmado](https://colmado.click): online orders and payments for bodegas and corner stores.
 - [reserv.click](https://reserv.click): free short links and QR codes.
-- [HemiAI](https://hemiai.click): brand events and giveaways, results recorded on chain.
+- [HemiAI](https://hemiai.click): remembers every person a business serves and drafts each reply.
 
 ## Portfolio
 

@@ -1,14 +1,7 @@
 name: Sync identity
 
 on:
-  schedule:
-    - cron: "15 5 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/scripts/sync-identity.py"
-      - ".github/workflows/sync-identity.yml"
+  workflow_dispatch: # by hand only since 2026-12-22: what it reads is private now, so every daily run failed
 
 jobs:
   sync:
